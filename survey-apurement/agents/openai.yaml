@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apurement enquete"
+  short_description: "Generer des codes d'apurement d'enquetes"
+  default_prompt: "Use $survey-apurement to build Stata or R cleaning scripts for this survey."
