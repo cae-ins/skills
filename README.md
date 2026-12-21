@@ -1,6 +1,6 @@
 # Skills
 
-Bibliothèque de skills pour agents de code (Claude Code, Codex). Un skill est un dossier d'instructions que l'agent lit avant de travailler : il fixe une méthode et un style, pas un programme.
+Bibliothèque de skills pour agents de code (Claude Code, Codex). Un skill est un dossier d'instructions que l'agent lit avant de travailler. Ce repository retrace l'ensemble des skills build par l'unité Innovation de l'ANSTAT. Ces skills sont au préalable conçus pour accélérer des étapes spécifiques de la production statistique. Au mieux, ils devront suivre les différentes étapes du GSBPM pour accélérer la production statistique à travers l'IA agentique.
 
 ## Skills disponibles
 
