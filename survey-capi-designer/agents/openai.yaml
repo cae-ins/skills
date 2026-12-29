@@ -1,0 +1,4 @@
+interface:
+  display_name: "Questionnaire CAPI Survey Solutions"
+  short_description: "Du questionnaire papier au questionnaire Survey Solutions Designer"
+  default_prompt: "Use $survey-capi-designer to turn this paper questionnaire into a Survey Solutions questionnaire."
